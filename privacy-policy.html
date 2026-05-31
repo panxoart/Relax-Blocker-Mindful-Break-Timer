@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Relax Blocker — Mindful Break Timer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f8faf8;
+      color: #1a2e1a;
+      line-height: 1.7;
+    }
+
+    .top-bar {
+      height: 4px;
+      background: linear-gradient(90deg, #5c6b4a, #7a8c64, #6a8a8c, #a8b894);
+    }
+
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 32px;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .logo {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1a2e1a;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 15px;
+      color: #6b8f6b;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .summary-box {
+      background: #edf5ed;
+      border: 1px solid rgba(92,107,74,0.25);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+
+    .summary-box h2 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #5c6b4a;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+
+    .summary-box ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .summary-box li {
+      font-size: 14px;
+      color: #2c4a2c;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .summary-box li::before {
+      content: '✓';
+      color: #5c6b4a;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    section h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a2e1a;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(0,0,0,0.07);
+    }
+
+    section p {
+      font-size: 15px;
+      color: #3a4a3a;
+      margin-bottom: 10px;
+    }
+
+    section ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    section ul li {
+      font-size: 15px;
+      color: #3a4a3a;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    section ul li::before {
+      content: '·';
+      position: absolute;
+      left: 0;
+      color: #7a8c64;
+      font-weight: 700;
+    }
+
+    .contact-box {
+      background: #f0f5f0;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 8px;
+    }
+
+    .contact-box a {
+      color: #5c6b4a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    .updated {
+      font-size: 13px;
+      color: #9cad9c;
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(0,0,0,0.07);
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: #9cad9c;
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar"></div>
+
+<header>
+  <div class="logo">🌿</div>
+  <h1>Privacy Policy</h1>
+  <p>Relax Blocker — Mindful Break Timer · Chrome Extension</p>
+</header>
+
+<main>
+
+  <div class="summary-box">
+    <h2>TL;DR — The short version</h2>
+    <ul>
+      <li>We collect zero personal data</li>
+      <li>Nothing is sent to any server — ever</li>
+      <li>All settings stay only on your device</li>
+      <li>No analytics, no tracking, no ads</li>
+      <li>No account or sign-in required</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>1. Overview</h2>
+    <p>
+      Relax Blocker — Mindful Break Timer is a Chrome browser extension designed to help users manage screen time
+      and take mindful breaks from websites. This Privacy Policy explains how the extension
+      handles your data — or rather, why it doesn't need to handle any data at all.
+    </p>
+  </section>
+
+  <section>
+    <h2>2. Data We Collect</h2>
+    <p><strong>We collect no personal data whatsoever.</strong></p>
+    <p>The extension stores only the following information — locally on your device, using Chrome's built-in <code>chrome.storage.local</code> API:</p>
+    <ul>
+      <li>Your list of blocked websites (e.g. youtube.com)</li>
+      <li>Your daily time limit setting (in minutes)</li>
+      <li>Your break duration setting (in minutes)</li>
+      <li>Today's accumulated usage time (in minutes)</li>
+      <li>Today's date (to reset the counter each day)</li>
+    </ul>
+    <p style="margin-top:12px;">
+      This data never leaves your device. It is not synced, not uploaded, and not accessible
+      to anyone other than you.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Permissions We Use</h2>
+    <p>The extension requests the following Chrome permissions — and here is exactly why:</p>
+    <ul>
+      <li><strong>storage</strong> — to save your settings and usage data locally on your device</li>
+      <li><strong>tabs</strong> — to detect which website is currently active so we can track time accurately</li>
+      <li><strong>scripting</strong> — to display the break overlay screen when your limit is reached</li>
+      <li><strong>alarms</strong> — to check usage time periodically in the background</li>
+      <li><strong>host_permissions (&lt;all_urls&gt;)</strong> — to inject the break screen on any website you choose to block</li>
+    </ul>
+    <p style="margin-top:12px;">
+      None of these permissions are used to collect, read, or transmit any personal information.
+    </p>
+  </section>
+
+  <section>
+    <h2>4. Data Sharing</h2>
+    <p>
+      We do not share, sell, rent, or transmit any data to any third party — because we do not
+      collect any data in the first place. There are no third-party analytics, no advertising
+      networks, and no external services involved.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Data Storage & Retention</h2>
+    <p>
+      All data is stored locally using Chrome's <code>chrome.storage.local</code> API.
+      This data is automatically cleared when you uninstall the extension.
+      Usage counters reset automatically every day at midnight.
+      You can also manually reset the counter at any time from the extension popup.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Relax Blocker — Mindful Break Timer does not knowingly collect any information from anyone,
+      including children under the age of 13. Since no data is collected at all,
+      there is no special risk to minors.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If we ever update this Privacy Policy, we will update the "Last updated" date below.
+      Continued use of the extension after any changes constitutes acceptance of the updated policy.
+      We will always maintain our core commitment: zero data collection.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Contact</h2>
+    <div class="contact-box">
+      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <p style="margin-top:10px;">
+        📧 <a href="mailto:krylovdatait@gmail.com">krylovdatait@gmail.com</a>
+      </p>
+    </div>
+  </section>
+
+  <p class="updated">Last updated: May 29, 2026</p>
+
+</main>
+
+<footer>
+  🌿 Relax Blocker — Mindful Break Timer · Take a breath. You deserve it.
+</footer>
+
+</body>
+</html>
